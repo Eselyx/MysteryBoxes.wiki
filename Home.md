@@ -9,11 +9,3 @@
 Please download (and check for proper versions): [EffectLib](https://dev.bukkit.org/projects/effectlib) and [ProtocolLib](https://www.spigotmc.org/resources/1997/).
 
 The latest version fully supports Spigot 1.14, 1.15 and soon will 1.16. If you are hosting a 1.8 server, please use the **Legacy Version** (in the download) which might not support all features.
-
-
-## Creating Boxes
-
-To start, use `/mb menu vault-manager`
-
-
-## Managing Users
