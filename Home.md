@@ -21,6 +21,8 @@ Please make sure you are providing all arguments provided in the menus. These ar
 
 ## Useful Links for Configuration
 
+Materials: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html
+
 Sounds: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html
 
 Colors: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Color.html
