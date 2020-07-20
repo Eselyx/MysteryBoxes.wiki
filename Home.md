@@ -14,6 +14,7 @@ The latest version fully supports Spigot 1.14, 1.15 and soon will 1.16. If you a
 Please make sure you are providing all arguments provided in the menus. These are the intended commands for the help menus.
 
 `/mb commands` - Commands Menu
+`/mb menus` - 
 `/mb permissions` - *Not Working*
 
 ## Useful Links for Configuration
