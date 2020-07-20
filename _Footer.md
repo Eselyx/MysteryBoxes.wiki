@@ -1,0 +1,1 @@
+MysteryBoxes is owned and develooped by Esylex and [xeRicker](https://www.spigotmc.org/resources/authors/xericker.71294/). Join [Cube Development](https://discord.gg/UDQBdQn) for additional support.
