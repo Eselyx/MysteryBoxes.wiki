@@ -14,13 +14,19 @@ The latest version fully supports Spigot 1.14, 1.15 and soon will 1.16. If you a
 Please make sure you are providing all arguments provided in the menus. These are the intended commands for the help menus.
 
 `/mb commands` - Commands Menu
+
 `/mb menus` - 
+
 `/mb permissions` - *Not Working*
 
 ## Useful Links for Configuration
+
 Sounds: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html
+
 Colors: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Color.html
+
 Firework Types: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/FireworkEffect.Type.html
+
 Color Codes: https://www.spigotmc.org/attachments/example2-png.188806/
 
 ## Placeholders
