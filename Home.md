@@ -2,7 +2,7 @@
 
 # [MysteryBoxes Documentation](https://www.spigotmc.org/resources/mysteryboxes-%E2%9E%A4-designed-for-networks-small-servers.12330/) v367 (unreleased)
 
-#### If this guide is missing something or you need further assistance, please join our [Support Server](https://discord.gg/UDQBdQn) and report what can be added to this documentation.
+#### If this guide is missing something or you need further assistance, please join our [Support Server](https://discord.gg/UDQBdQn) and report what can be added to this documentation. This guide will only support the latest version of Mystery Boxes.
 
 ## Dependencies/Versions
 
