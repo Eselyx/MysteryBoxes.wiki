@@ -10,6 +10,8 @@ Please download (and check for proper versions): [EffectLib](https://dev.bukkit.
 
 The latest version fully supports Spigot 1.14, 1.15 and soon will 1.16. If you are hosting a 1.8 server, please use the **Legacy Version** (in the download) which might not support all features.
 
+Review the [changelog](https://www.spigotmc.org/resources/mysteryboxes-%E2%9E%A4-designed-for-networks-small-servers.12330/updates) when there are updates!
+
 ## Help Commands
 Please make sure you are providing all arguments provided in the menus. These are the intended commands for the help menus.
 
