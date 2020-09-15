@@ -1,6 +1,6 @@
 <img src= "https://proxy.spigotmc.org/483156ecd5a040f807713c00ecfeb8de82227dfd?url=https%3A%2F%2Fi.imgur.com%2F4snj76M.jpg">
 
-# [MysteryBoxes Documentation](https://www.spigotmc.org/resources/mysteryboxes-%E2%9E%A4-designed-for-networks-small-servers.12330/) v368
+# [MysteryBoxes Documentation](https://www.spigotmc.org/resources/mysteryboxes-%E2%9E%A4-designed-for-networks-small-servers.12330/) v369
 
 #### If this guide is missing something or you need further assistance, please join our [Support Server](https://discord.gg/UDQBdQn) and report what can be added to this documentation. This guide will only support the latest version of Mystery Boxes.
 
@@ -17,9 +17,18 @@ Please make sure you are providing all arguments provided in the menus. These ar
 
 `/mb commands` - Commands Menu
 
-`/mb menus` - 
+`/mb menus` - List of Menus
 
 `/mb permissions` - *Not Working*
+
+
+## To create a Mystery Box
+
+1. Place Ender Chests where you would like them to be.
+2. Type `/mb menu vault-manager` to open the menu for creating a Mystery Box. Enable edit-mode by clicking the Ender Chest in the center of the menu.
+3. Exit the menu, right-click the placed Ender Chests to create a Mystery Box. Left click the Ender Chest to remove the Mystery Box property.
+4. Leave the editor by reopening the menu and clicking the Ender Chest again.
+
 
 ## Useful Links for Configuration
 
