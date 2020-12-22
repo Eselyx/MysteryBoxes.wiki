@@ -7,3 +7,16 @@
 1. Enter the Mystery Vault Manager menu (/mb menu vault-manager)
 2. Enable the Mystery Vault Edit mode
 3. Hold SHIFT and either Right Click (to create) or Left Click (to remove) a block
+
+# Frequently asked questions
+**How to create a hologram above a Mystery Vault?**
+> The hologram is created automatically upon creating the Mystery Vault.
+
+**Upon trying to create a Mystery Vault, "Another Vault Found" appears.**
+> Each Mystery Vault needs some space, thus you can't create very close to one another.
+
+**Does a Mystery Vault need to be an Ender Chest?**
+> This is not the case.
+
+**Can I edit or disable particles around a Mystery Vault?**
+> Yes, you may edit them in the vaults-config.yml file.
