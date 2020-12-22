@@ -24,5 +24,5 @@
 **Can I edit or disable particles around a Mystery Vault?**
 > Yes, you may edit them in the vaults-config.yml file.
 
-**Can players open a Mystery Vault by a command?**
+**Can players open a Mystery Vault via a command?**
 > Yes, all they need to do is type: /mb menu vault.
