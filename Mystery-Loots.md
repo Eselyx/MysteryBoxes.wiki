@@ -18,3 +18,6 @@
 3. Assign a Mystery Loot using a proper format - "- loot id;loot chance" (for example "- my-first-loot;50")
 
 **NOTE:** You can assign as many Mystery Loots as you want.
+
+# Make sure everything's alright
+Just to be sure, you may type "/mb listboxes" anytime to see if everything's alright with your Mystery Boxes.
