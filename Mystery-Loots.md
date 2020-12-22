@@ -20,4 +20,4 @@
 **NOTE:** You can assign as many Mystery Loots as you want.
 
 # Make sure everything's alright
-Just to be sure, you may type "/mb listboxes" anytime to see if everything's alright with your Mystery Boxes.
+Just to be sure, you may type "/mb listloots" anytime to see if everything's alright with your Mystery Loots.
