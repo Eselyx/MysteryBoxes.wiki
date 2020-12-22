@@ -22,3 +22,13 @@
 * The permission is mysteryboxes.item-[menu ID].[item ID] _(can be edited)_
 * These permissions are located in the Menus' config files (for example /MysteryBoxes/menus/menu-vault.yml)
 * Replace the Item ID with a star to unlock all the Items
+
+# List of Menu IDs
+* VAULT
+* VAULT_MANAGER
+* VAULT_LIST
+* OPEN_BOXES
+* CUSTOMIZE_OPENING
+* OPENING_THEMES
+* LOOT_HISTORY
+* CRAFT_BOXES
