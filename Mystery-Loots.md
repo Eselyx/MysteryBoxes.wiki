@@ -13,8 +13,8 @@
 5. Configure the Mystery Loot by your own preferences
 
 # How to assign a Mystery Loot to a Mystery Box?
-1. Head over to your desired Mystery Box
+1. Head over to a Mystery Box of your choice
 2. Scroll down until you find the "loot-settings" section
-3. Assign a Mystery Loot using "- loot id;loot chance" format (for example "- my-first-loot;50")
+3. Assign a Mystery Loot using a proper format - "- loot id;loot chance" (for example "- my-first-loot;50")
 
-**NOTE:** There's no limit on how many Mystery Loots you can assign to a Mystery Box.
+**NOTE:** You can assign as many Mystery Loots as you want.
