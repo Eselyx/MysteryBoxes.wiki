@@ -9,6 +9,9 @@
 4. Delete the common-box.yml (this Mystery Box is just an example, this step is optional)
 5. Configure the Mystery Box by your own preferences
 
+# Make sure everything's alright
+Just to be sure, you may type "/mb listboxes" anytime to see if everything's alright with your Mystery Boxes.
+
 # Some useful commands to manage Mystery Boxes
 * /mb setboxes [player] [box ID] [amount]
 * /mb addboxes [player] [box ID] [amount]
