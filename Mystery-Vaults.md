@@ -10,7 +10,10 @@
 2. Enable the Mystery Vault Edit mode
 3. Hold SHIFT and either Right Click (to create) or Left Click (to remove) a block
 
-# Frequently asked questions
+# Frequently Asked Questions
+* **Players can't open any Mystery Vault on the server**
+  * Make sure they have proper permission (the default permission is mysteryboxes.mystery-vault.open).
+
 * **Where can I find the config file?**
   * The config file is located in /MysteryBoxes/vaults/vaults-config.yml.
 
