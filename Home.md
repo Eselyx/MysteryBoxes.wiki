@@ -1,10 +1,5 @@
 ![](https://proxy.spigotmc.org/483156ecd5a040f807713c00ecfeb8de82227dfd?url=https%3A%2F%2Fi.imgur.com%2F4snj76M.jpg)
 
-***
-**If this guide is missing something or you need further assistance, please join our Support Server and report what can be added to this wiki.**
-**This guide will only support the latest version of MysteryBoxes.**
-***
-
 # Getting Started
 * [Create your first Mystery Vault](https://github.com/Eselyx/MysteryBoxes/wiki/Mystery-Vaults)
 * [Learn about Mystery Boxes](https://github.com/Eselyx/MysteryBoxes/wiki/Mystery-Boxes)
