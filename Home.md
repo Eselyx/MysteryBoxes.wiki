@@ -23,9 +23,9 @@
 * Review the changelog when there are updates
 
 # References
-
-* Materials: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html
+* Particles: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Particle.html
 * Sounds: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html
-* Colors: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Color.html
+* Materials: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html
 * Firework Types: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/FireworkEffect.Type.html
+* Colors: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Color.html
 * Color Codes: https://www.spigotmc.org/attachments/example2-png.188806/
