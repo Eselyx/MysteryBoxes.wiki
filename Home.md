@@ -12,9 +12,7 @@
 1. Purchase and download the plugin
 2. Unzip the package and put the ".jar" file in your server's /plugins/ directory
 3. Start the server (the plugin will generate all the necessary files)
-4. Configure the plugin with desired settings
-5. Restart the server (reload may cause some issues)
-6. Enjoy the plugin!
+4. Enjoy the plugin!
 
 # Dependencies & Versions
 Please download (and check for proper versions): **EffectLib** and **ProtocolLib**
