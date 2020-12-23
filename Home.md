@@ -6,6 +6,7 @@
 * [Learn about Mystery Loots](https://github.com/Eselyx/MysteryBoxes/wiki/Mystery-Loots)
 * [Learn about Mystery Dust](https://github.com/Eselyx/MysteryBoxes/wiki/Mystery-Dust)
 * [Configure the Plugin](https://github.com/Eselyx/MysteryBoxes/wiki/Configuration)
+* [Choose your Data Storage](https://github.com/Eselyx/MysteryBoxes/wiki/Data-Storage)
 * [Manage your Permissions](https://github.com/Eselyx/MysteryBoxes/wiki/Permissions)
 * [Frequently Asked Questions](https://github.com/Eselyx/MysteryBoxes/wiki/Frequently-Asked-Questions)
 
