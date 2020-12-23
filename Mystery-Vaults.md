@@ -1,7 +1,9 @@
 ![](https://proxy.spigotmc.org/483156ecd5a040f807713c00ecfeb8de82227dfd?url=https%3A%2F%2Fi.imgur.com%2F4snj76M.jpg)
 
-**Mystery Vaults are places where players can open and craft their Mystery Boxes, view statistics, view loot history, and else.**
-**This page of the wiki will guide you through how to create your first Mystery Vault.**
+***
+* **Mystery Vaults are places where players can open and craft their Mystery Boxes, view Statistics, view Loot History, and else**
+* **This page of the wiki will guide you through how to create your first Mystery Vault**
+***
 
 # How to create a Mystery Vault?
 1. Enter the Mystery Vault Manager menu (/mb menu vault-manager)
@@ -22,7 +24,7 @@
 > This is not the case.
 
 **Can I edit or disable particles around a Mystery Vault?**
-> Yes, you may edit them in the vaults-config.yml file.
+> Yes, you may edit them in the /MysteryBoxes/vaults/vaults-config.yml file.
 
 **Can players open a Mystery Vault via a command?**
 > Yes, all they need to do is type: /mb menu vault.
