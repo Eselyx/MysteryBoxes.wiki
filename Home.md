@@ -1,7 +1,17 @@
 ![](https://proxy.spigotmc.org/483156ecd5a040f807713c00ecfeb8de82227dfd?url=https%3A%2F%2Fi.imgur.com%2F4snj76M.jpg)
 
-**If this guide is missing something or you need further assistance, please join our Support Server and report what can be added to this documentation.**
-**This guide will only support the latest version of Mystery Boxes.**
+***
+**If this guide is missing something or you need further assistance, please join our Support Server and report what can be added to this wiki.**
+**This guide will only support the latest version of MysteryBoxes.**
+***
+
+# Getting Started
+* [Create your first Mystery Vault](https://github.com/Eselyx/MysteryBoxes/wiki/Mystery-Vaults)
+* [Learn about Mystery Boxes](https://github.com/Eselyx/MysteryBoxes/wiki/Mystery-Boxes)
+* [Learn about Mystery Loots](https://github.com/Eselyx/MysteryBoxes/wiki/Mystery-Loots)
+* [Learn about Mystery Dust](https://github.com/Eselyx/MysteryBoxes/wiki/Mystery-Dust)
+* [Configure the Plugin](https://github.com/Eselyx/MysteryBoxes/wiki/Configuration)
+* [Frequently Asked Questions](https://github.com/Eselyx/MysteryBoxes/wiki/Frequently-Asked-Questions)
 
 # Installation
 1. Purchase and download the plugin
@@ -20,13 +30,10 @@ If you are hosting a **1.8** server, please use the **Legacy Version** (in the d
 
 Review the changelog when there are updates!
 
-# Useful Links for Configuration
-Materials: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html
+# References
 
-Sounds: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html
-
-Colors: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Color.html
-
-Firework Types: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/FireworkEffect.Type.html
-
-Color Codes: https://www.spigotmc.org/attachments/example2-png.188806/
+* Materials: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html
+* Sounds: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html
+* Colors: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Color.html
+* Firework Types: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/FireworkEffect.Type.html
+* Color Codes: https://www.spigotmc.org/attachments/example2-png.188806/
