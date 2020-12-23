@@ -5,7 +5,7 @@
 * **This page of the wiki will guide you through how to create your first Mystery Vault**
 ***
 
-# How to create a Mystery Vault?
+# How to create or remove a Mystery Vault?
 1. Enter the Mystery Vault Manager menu (/mb menu vault-manager)
 2. Enable the Mystery Vault Edit mode
 3. Hold SHIFT and either Right Click (to create) or Left Click (to remove) a block
