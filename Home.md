@@ -15,13 +15,10 @@
 4. Enjoy the plugin!
 
 # Dependencies & Versions
-Please download (and check for proper versions): **EffectLib** and **ProtocolLib**
-
-The latest version fully supports Spigot **1.14**, **1.15**, and **1.16** (the latest version is always prioritized). 
-
-If you are hosting a **1.8** server, please use the **Legacy Version** (in the download) which might not support all features.
-
-Review the changelog when there are updates!
+* Please download (and check for proper versions) **EffectLib** and **ProtocolLib**
+* The latest version fully supports Spigot **1.14**, **1.15**, and **1.16** (the latest version is always prioritized)
+* If you are hosting a **1.8** server, please use the **Legacy Version** (in the download) which might not support all features
+* Review the changelog when there are updates
 
 # References
 
