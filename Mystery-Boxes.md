@@ -2,7 +2,7 @@
 
 ***
 * **Mystery Boxes are magic-enchanted chests that players can open to get loot**
-* **Each Mystery Box has its own Mystery Loots which decide what players will get
+* **Each Mystery Box has its own Mystery Loots which decide what players will get**
 * **You may create an unlimited amount of Mystery Boxes and configure them by your own preferences**
 ***
 
