@@ -13,6 +13,9 @@
 4. Delete the common-loot.yml (this Mystery Loot is just an example, you may keep it if you want)
 5. Configure the Mystery Loot by your own preferences
 
+# How to create a Mystery Box?
+* Click [HERE](https://github.com/Eselyx/MysteryBoxes/wiki/Mystery-Boxes) for more information
+
 # How to assign a Mystery Loot to a Mystery Box?
 1. Head over to a Mystery Box of your choice
 2. Scroll down until you find the "loot-settings" section
