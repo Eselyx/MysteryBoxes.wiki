@@ -1,11 +1,9 @@
 ![](https://proxy.spigotmc.org/483156ecd5a040f807713c00ecfeb8de82227dfd?url=https%3A%2F%2Fi.imgur.com%2F4snj76M.jpg)
 
 ***
-* **Mystery Loot is a core part of how Mystery Boxes work**
 * **Players receive Mystery Loot upon opening a Mystery Box**
-* **You can create as many Mystery Loots as you want and configure them by your own preferences**
-* **Each Mystery Loot has its own chance which decides how hard is to get that certain Mystery Loot**
-* **This page of the wiki will guide you through how to create your first Mystery Loot**
+* **Create as many Mystery Loots as you want and configure them by your own preferences**
+* **Each Mystery Loot has its own chance which decides how hard is to get it**
 ***
 
 # How to create a Mystery Loot?
