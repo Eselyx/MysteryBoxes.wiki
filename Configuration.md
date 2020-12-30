@@ -6,33 +6,33 @@
 ***
 
 # Config
-_/MysteryBoxes/config.yml_
+Source: /MysteryBoxes/config.yml
 
 * Here you can find general settings such as permissions, time zones, MySQL database, and else
 * Type "/mb scanconfig" to see if everything's alright with your file
 * Here's the raw example of the file: https://pastebin.com/raw/YLCtAyvM
 
 # Language
-_/MysteryBoxes/language.yml_
+Source: /MysteryBoxes/language.yml
 
 * Here you can find most of the messages which are sent to the players
 * Type "/mb scanlanguage" to see if everything's alright with your file
 * Here's the raw example of the file: https://pastebin.com/raw/9EAc5uB6
 
 # Mystery Boxes Folder
-_/MysteryBoxes/mystery-boxes/_
+Source: /MysteryBoxes/mystery-boxes/
 
 * This folder contains all Mystery Boxes 
 * Click [HERE](https://github.com/Eselyx/MysteryBoxes/wiki/Mystery-Boxes) for more information
 
 # Mystery Loots Folder
-_/MysteryBoxes/mystery-loots/_
+Source: /MysteryBoxes/mystery-loots/
 
 * This folder contains all Mystery Loots
 * Click [HERE](https://github.com/Eselyx/MysteryBoxes/wiki/Mystery-Loots) for more information
 
 # Vaults Folder
-_/MysteryBoxes/vaults/_
+Source: /MysteryBoxes/vaults/
 
 * vaults-config.yml - configure Mystery Vaults by your own preferences
 * vaults-data.yml - local data storage for Mystery Vaults (do not edit)
@@ -40,9 +40,9 @@ _/MysteryBoxes/vaults/_
 * Click [HERE](https://github.com/Eselyx/MysteryBoxes/wiki/Mystery-Vaults) for more information
 
 # Menus Folder
-_/MysteryBoxes/menus/_
+Source: /MysteryBoxes/menus/
 
-* This folder contains configuration of all the Menus
+* This folder contains the configuration of all the Menus
 * Click [HERE](https://github.com/Eselyx/MysteryBoxes/wiki/Menus) for more information
 
 # Other
