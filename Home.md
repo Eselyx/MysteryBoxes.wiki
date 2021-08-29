@@ -1,26 +1,25 @@
-![](https://proxy.spigotmc.org/483156ecd5a040f807713c00ecfeb8de82227dfd?url=https%3A%2F%2Fi.imgur.com%2F4snj76M.jpg)
-
-# Getting Started
-* [Create your first Mystery Vault](https://github.com/Eselyx/MysteryBoxes/wiki/Mystery-Vaults)
-* [Learn about Mystery Boxes](https://github.com/Eselyx/MysteryBoxes/wiki/Mystery-Boxes)
-* [Learn about Mystery Loots](https://github.com/Eselyx/MysteryBoxes/wiki/Mystery-Loots)
-* [Learn about Mystery Dust](https://github.com/Eselyx/MysteryBoxes/wiki/Mystery-Dust)
-* [Configure the Plugin](https://github.com/Eselyx/MysteryBoxes/wiki/Configuration)
-* [Choose your Data Storage](https://github.com/Eselyx/MysteryBoxes/wiki/Data-Storage)
-* [Manage your Permissions](https://github.com/Eselyx/MysteryBoxes/wiki/Permissions)
-* [Frequently Asked Questions](https://github.com/Eselyx/MysteryBoxes/wiki/Frequently-Asked-Questions)
-
 # Installation
-1. Purchase and download the plugin
-2. Unzip the package and put the ".jar" file in your server's /plugins/ directory
+1. Purchase (thanks!) and download the plugin
+2. Unzip (if necessary) the package and put the ".jar" file in your server's /plugins/ directory
 3. Start the server (the plugin will generate all the necessary files)
 4. Enjoy the plugin!
 
-# Dependencies & Versions
-* Please download (and check for proper versions) **EffectLib** and **ProtocolLib**
-* The latest version fully supports Spigot **1.14**, **1.15**, and **1.16** (the latest version is always prioritized)
-* If you are hosting a **1.8** server, please use the **Legacy Version** (in the download) which might not support all features
-* Review the changelog when there are updates
+# Getting Started
+* [Learn about Mystery Boxes](https://github.com/Eselyx/MysteryBoxes/wiki/Mystery-Boxes)
+* [Learn about Mystery Loots](https://github.com/Eselyx/MysteryBoxes/wiki/Mystery-Loots)
+* [Learn about Mystery Dust](https://github.com/Eselyx/MysteryBoxes/wiki/Mystery-Dust)
+* [Learn about Mystery Vaults](https://github.com/Eselyx/MysteryBoxes/wiki/Mystery-Vaults)
+* [Configuration](https://github.com/Eselyx/MysteryBoxes/wiki/Configuration)
+* [Data Storage](https://github.com/Eselyx/MysteryBoxes/wiki/Data-Storage)
+* [Permissions](https://github.com/Eselyx/MysteryBoxes/wiki/Permissions)
+* [Frequently Asked Questions](https://github.com/Eselyx/MysteryBoxes/wiki/Frequently-Asked-Questions)
+
+# Disclousure
+* Please, download and install **EffectLib** as well as **ProtocolLib**
+* The latest version of Spigot is always prioritized when it comes to compatibility
+* You may use the plugin on old versions of Spigot, but only at your own risk
+* The plugin may or may not work on anything other than Spigot (e.x. Paper)
+* You may use ViaVersion to allow older Minecraft clients to join your server
 
 # References
 * Particles: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Particle.html
