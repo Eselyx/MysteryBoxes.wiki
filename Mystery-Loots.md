@@ -10,8 +10,5 @@
 2. Scroll down until you find the "loot-settings" section
 3. Assign the Mystery Loot using: "[loot id];[loot chance]" (for example, "my-custom-loot;100")
 
-# How to create a Mystery Box?
-* [Click Here](https://github.com/Eselyx/MysteryBoxes/wiki/Mystery-Boxes) to learn about Mystery Boxes
-
 # Make sure everything's alright
 * You may type **/mb listloots** to validate the configuration of Mystery Loots
