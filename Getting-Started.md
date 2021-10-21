@@ -12,7 +12,6 @@
 * [Mystery Vaults](https://github.com/Eselyx/MysteryBoxes/wiki/Mystery-Vaults)
 * [Basic Configuration](https://github.com/Eselyx/MysteryBoxes/wiki/Configuration)
 * [Assign Permissions](https://github.com/Eselyx/MysteryBoxes/wiki/Permissions)
-* [Frequently Asked Questions](https://github.com/Eselyx/MysteryBoxes/wiki/Frequently-Asked-Questions)
 
 # Disclousure
 * Please, download and install **EffectLib** as well as **ProtocolLib**
