@@ -16,7 +16,7 @@
 # How to create a Mystery Loot?
 * [Click Here](https://github.com/Eselyx/MysteryBoxes/wiki/Mystery-Loots) to learn about Mystery Loots
 
-# Manage your Mystery Boxes
+# Manage Mystery Boxes
 * /mb setboxes [player] [box ID] [amount]
 * /mb addboxes [player] [box ID] [amount]
 * /mb removeboxes [player] [box ID] [amount]
