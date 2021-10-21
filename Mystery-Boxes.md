@@ -1,9 +1,8 @@
 ***
 * Mystery Boxes may contain everything you can think of - from items to perks and gadgets
-* Each Mystery Box has its own Mystery Loots which you can assign in the configuration
+* Each Mystery Box has its own Mystery Loots, which you can assign in the configuration
 * Upon opening, a random set of Mystery Loots are chosen (based on the %) and then given to players
-* Mystery Boxes may be given to players by commands 
-* Mystery Boxes may be also locked from players via permissions (great VIP feature)
+* Mystery Boxes may be locked using permissions (great VIP feature)
 ***
 
 # How to create a Mystery Box?
