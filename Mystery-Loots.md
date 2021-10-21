@@ -1,25 +1,17 @@
-![](https://proxy.spigotmc.org/483156ecd5a040f807713c00ecfeb8de82227dfd?url=https%3A%2F%2Fi.imgur.com%2F4snj76M.jpg)
-
-***
-* **Players receive Mystery Loot upon opening a Mystery Box**
-* **Create as many Mystery Loots as you want and configure them by your own preferences**
-* **Each Mystery Loot has its own chance which decides how hard is to get it**
-***
-
 # How to create a Mystery Loot?
-1. Head over to the Mystery Loots folder (/MysteryBoxes/mystery-loots)
+1. Open the Mystery Loots' folder (/MysteryBoxes/mystery-loots)
 2. Copy and paste the already existing Mystery Loot (common-loot.yml)
-3. Change the ID (name of the file) of the Mystery Loot (for example my-custom-loot.yml)
+3. Change the ID (name of the file) of the Mystery Loot (for example, my-custom-loot.yml)
 4. Delete the common-loot.yml (this Mystery Loot is just an example, you may keep it if you want)
 5. Configure the Mystery Loot by your own preferences
 
-# How to create a Mystery Box?
-* Click [HERE](https://github.com/Eselyx/MysteryBoxes/wiki/Mystery-Boxes) for more information
-
-# How to assign a Mystery Loot to a Mystery Box?
-1. Head over to a Mystery Box of your choice
+# How to assign a Mystery Loot?
+1. Head over and open a Mystery Box of your choice
 2. Scroll down until you find the "loot-settings" section
-3. Assign a Mystery Loot using a proper format ("loot id;loot chance")
+3. Assign the Mystery Loot using: "[loot id];[loot chance]" (for example, "my-custom-loot;100")
+
+# How to create a Mystery Box?
+* [Click Here](https://github.com/Eselyx/MysteryBoxes/wiki/Mystery-Boxes) to learn about Mystery Boxes
 
 # Make sure everything's alright
-Just to be sure, you may type "/mb listloots" anytime to see if everything's alright with your Mystery Loots.
+* You may type **/mb listloots** to validate the configuration of Mystery Loots
