@@ -1,39 +1,40 @@
-***
-* **Configuration of the plugin is very complex yet very simple to understand when you get a hang of it**
-* **The default configuration is written in English, but you can translate it into other languages**
-***
-
 # config.yml
 
-* Here you can find general settings such as permissions, time zones, MySQL database, and else
-* Type "/mb scanconfig" to see if everything's alright with your file
-* Here's the raw example of the file: https://pastebin.com/raw/YLCtAyvM
+* General plugin settings
+* Preview: https://hastebin.com/ayexebifoq.yaml
 
 # language.yml
 
-* Here you can find most of the messages which are sent to the players
-* Type "/mb scanlanguage" to see if everything's alright with your file
-* Here's the raw example of the file: https://pastebin.com/raw/9EAc5uB6
+* General plugin messages
+* Preview: https://hastebin.com/otavipobey.less
 
-# Mystery Boxes
+# /mystery-boxes
 
-* This folder contains all Mystery Boxes 
-* Click [HERE](https://github.com/Eselyx/MysteryBoxes/wiki/Mystery-Boxes) for more information
+* Contains settings for Mystery Boxes
+* Preview: https://hastebin.com/eqazusuwah.yaml
+* [Click Here](https://github.com/Eselyx/MysteryBoxes/wiki/Mystery-Boxes) to learn about Mystery Boxes
 
-# Mystery Loots
+# /mystery-loots
 
-* This folder contains all Mystery Loots
-* Click [HERE](https://github.com/Eselyx/MysteryBoxes/wiki/Mystery-Loots) for more information
+* Contains settings for Mystery Loots
+* Preview: https://hastebin.com/biwihiqaso.yaml
+* [Click Here](https://github.com/Eselyx/MysteryBoxes/wiki/Mystery-Loots) to learn about Mystery Loots
 
-# Mystery Vaults
+# /mystery-vaults
 
-* vaults-config.yml - configure Mystery Vaults by your own preferences
-* vaults-data.yml - local data storage for Mystery Vaults (do not edit)
+* Contains settings for Mystery Vaults
+* Preview: https://hastebin.com/jegejohixi.yaml
+* [Click Here](https://github.com/Eselyx/MysteryBoxes/wiki/Mystery-Vaults) to learn about Mystery Loots
+* This folder also contains a data file, which we don't recommend to edit
 
-* Click [HERE](https://github.com/Eselyx/MysteryBoxes/wiki/Mystery-Vaults) for more information
+# /opening-themes
 
-# Menus
-Source: /MysteryBoxes/menus/
+* Contains settings for Opening Themes
+* Preview: https://hastebin.com/ohujomoton.less
+* [Click Here](https://github.com/Eselyx/MysteryBoxes/wiki/Opening-Themes) to learn about Opening Themes
 
-* This folder contains the configuration of all the Menus
-* Click [HERE](https://github.com/Eselyx/MysteryBoxes/wiki/Menus) for more information
+# /menus
+
+* Contains settings for Menus
+* Preview: https://hastebin.com/xudigecide.less
+* [Click Here](https://github.com/Eselyx/MysteryBoxes/wiki/Menus) to learn about Menus
