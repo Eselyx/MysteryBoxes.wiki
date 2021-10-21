@@ -11,7 +11,6 @@
 * [Mystery Dust](https://github.com/Eselyx/MysteryBoxes/wiki/Mystery-Dust)
 * [Mystery Vaults](https://github.com/Eselyx/MysteryBoxes/wiki/Mystery-Vaults)
 * [Basic Configuration](https://github.com/Eselyx/MysteryBoxes/wiki/Configuration)
-* [Choose Data Storage](https://github.com/Eselyx/MysteryBoxes/wiki/Data-Storage)
 * [Assign Permissions](https://github.com/Eselyx/MysteryBoxes/wiki/Permissions)
 * [Frequently Asked Questions](https://github.com/Eselyx/MysteryBoxes/wiki/Frequently-Asked-Questions)
 
