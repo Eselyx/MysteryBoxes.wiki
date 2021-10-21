@@ -2,16 +2,17 @@
 1. Purchase (thanks!) and download the plugin
 2. Unzip (if necessary) the package and put the ".jar" file in your server's /plugins/ directory
 3. Start the server (the plugin will generate all the necessary files)
-4. Enjoy the plugin!
+4. Configurate the plugin by your own preferences
+5. Restart the server and have fun
 
 # Getting Started
-* [Learn about Mystery Boxes](https://github.com/Eselyx/MysteryBoxes/wiki/Mystery-Boxes)
-* [Learn about Mystery Loots](https://github.com/Eselyx/MysteryBoxes/wiki/Mystery-Loots)
-* [Learn about Mystery Dust](https://github.com/Eselyx/MysteryBoxes/wiki/Mystery-Dust)
-* [Learn about Mystery Vaults](https://github.com/Eselyx/MysteryBoxes/wiki/Mystery-Vaults)
-* [Configuration](https://github.com/Eselyx/MysteryBoxes/wiki/Configuration)
-* [Data Storage](https://github.com/Eselyx/MysteryBoxes/wiki/Data-Storage)
-* [Permissions](https://github.com/Eselyx/MysteryBoxes/wiki/Permissions)
+* [Mystery Boxes](https://github.com/Eselyx/MysteryBoxes/wiki/Mystery-Boxes)
+* [Mystery Loots](https://github.com/Eselyx/MysteryBoxes/wiki/Mystery-Loots)
+* [Mystery Dust](https://github.com/Eselyx/MysteryBoxes/wiki/Mystery-Dust)
+* [Mystery Vaults](https://github.com/Eselyx/MysteryBoxes/wiki/Mystery-Vaults)
+* [Basic Configuration](https://github.com/Eselyx/MysteryBoxes/wiki/Configuration)
+* [Choose Data Storage](https://github.com/Eselyx/MysteryBoxes/wiki/Data-Storage)
+* [Assign Permissions](https://github.com/Eselyx/MysteryBoxes/wiki/Permissions)
 * [Frequently Asked Questions](https://github.com/Eselyx/MysteryBoxes/wiki/Frequently-Asked-Questions)
 
 # Disclousure
@@ -25,6 +26,6 @@
 * Particles: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Particle.html
 * Sounds: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html
 * Materials: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html
-* Firework Types: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/FireworkEffect.Type.html
+* Fireworks: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/FireworkEffect.Type.html
 * Colors: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Color.html
 * Color Codes: https://www.spigotmc.org/attachments/example2-png.188806/
