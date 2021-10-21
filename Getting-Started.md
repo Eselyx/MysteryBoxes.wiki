@@ -10,8 +10,8 @@
 * [Mystery Loots](https://github.com/Eselyx/MysteryBoxes/wiki/Mystery-Loots)
 * [Mystery Dust](https://github.com/Eselyx/MysteryBoxes/wiki/Mystery-Dust)
 * [Mystery Vaults](https://github.com/Eselyx/MysteryBoxes/wiki/Mystery-Vaults)
-* [Basic Configuration](https://github.com/Eselyx/MysteryBoxes/wiki/Configuration)
-* [Assign Permissions](https://github.com/Eselyx/MysteryBoxes/wiki/Permissions)
+* [Configuration](https://github.com/Eselyx/MysteryBoxes/wiki/Configuration)
+* [Permissions](https://github.com/Eselyx/MysteryBoxes/wiki/Permissions)
 
 # Disclousure
 * Please, download and install **EffectLib** as well as **ProtocolLib**
