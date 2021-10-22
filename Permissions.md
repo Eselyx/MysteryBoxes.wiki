@@ -1,34 +1,33 @@
-![](https://proxy.spigotmc.org/483156ecd5a040f807713c00ecfeb8de82227dfd?url=https%3A%2F%2Fi.imgur.com%2F4snj76M.jpg)
+# Mystery Vaults
+* Permission to open: `mysteryboxes.mystery-vault.open`
 
-# Open a Mystery Vault
-* The permission is mysteryboxes.mystery-vault.open (can be edit)
-* This permission is located in /MysteryBoxes/config.yml
+# Mystery Boxes
+* Permission to open: `mysteryboxes.open.[box ID]` or `mysteryboxes.open.*`
+* Permission to craft: `mysteryboxes.craft.[box ID]` or `mysteryboxes.craft.*`
+* Permission to gift: `mysteryboxes.gift.[box ID]` or `mysteryboxes.gift.*`
 
-# Open a Mystery Box
-* The permission is mysteryboxes.open.[box ID] (can be edit)
-* These permissions are located in the Mystery Boxes' config files (for example /MysteryBoxes/mystery-boxes/common-loot.yml)
-* Replace the Mystery Box ID with a star to unlock all the Mystery Boxes
+# Opening Themes
+* Permission to unlock: `mysteryboxes.opening-theme.[theme ID]`
+* Replace `[theme ID]` with the corresponding theme (for example, `mysteryboxes.opening-theme.snowfrost`)
+* List of Theme IDs:\
+`SNOWFROST`\
+`METEORCASTER`\
+`EARTHCLIPSE`
 
-# Craft a Mystery Box
-* The permission is mysteryboxes.craft.[box ID] (can be edit)
-* These permissions are located in the Mystery Boxes' config files (for example /MysteryBoxes/mystery-boxes/common-loot.yml)
-* Replace the Mystery Box ID with a star to unlock all the Mystery Boxes
+# Commands
+* Permission to execute: 'mysteryboxes.command.[argument]'
+* Replace `[argument]` with the 1st argument of a command (for example, `mysteryboxes.command.setboxes` for /mb setboxes)
 
-# Open a Menu
-* The permission is mysteryboxes.menu.[menu ID] (can be edit)
-* Replace the Menu ID with a star to unlock all the Menus
-
-# See an Item in a Menu
-* The permission is mysteryboxes.item-[menu ID].[item ID] (can be edit)
-* These permissions are located in the Menus' config files (for example /MysteryBoxes/menus/menu-vault.yml)
-* Replace the Item ID with a star to unlock all the Items
-
-# List of Menu IDs
-* VAULT
-* VAULT_MANAGER
-* VAULT_LIST
-* OPEN_BOXES
-* CUSTOMIZE_OPENING
-* OPENING_THEMES
-* LOOT_HISTORY
-* CRAFT_BOXES
+# Menus
+* Permission to open: `mysteryboxes.menu.[menu ID]` or `mysteryboxes.menu.*`
+* Permission to see an item: `mysteryboxes.item-[menu ID].[item ID]` or `mysteryboxes.item-[menu ID].*`
+* Replace `[menu ID]` with the corresponding menu (for example, `mysteryboxes.menu.vault`)
+* List of Menu IDs:\
+`VAULT`\
+`VAULT_MANAGER`\
+`VAULT_LIST`\
+`OPEN_BOXES`\
+`CUSTOMIZE_OPENING`\
+`OPENING_THEMES`\
+`LOOT_HISTORY`\
+`CRAFT_BOXES`
