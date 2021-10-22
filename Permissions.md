@@ -15,7 +15,7 @@
 `EARTHCLIPSE`
 
 # Commands
-* Permission to execute: 'mysteryboxes.command.[argument]'
+* Permission to execute: `mysteryboxes.command.[argument]`
 * Replace `[argument]` with the 1st argument of a command (for example, `mysteryboxes.command.setboxes` for /mb setboxes)
 
 # Menus
