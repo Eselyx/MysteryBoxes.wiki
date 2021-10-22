@@ -5,14 +5,14 @@
 * Mystery Boxes may be locked using permissions (great VIP feature)
 ***
 
-# How to create a Mystery Box?
+# How to create Mystery Boxes?
 1. Open the Mystery Boxes' folder (/MysteryBoxes/mystery-boxes)
 2. Copy and paste the already existing Mystery Box (common-box.yml)
 3. Change the ID (name of the file) of the Mystery Box (for example, my-custom-box.yml)
 4. Delete the common-box.yml (this Mystery Box is just an example, you may keep it if you want)
 5. Configure the Mystery Box by your own preferences
 
-# How to create a Mystery Loot?
+# How to create Mystery Loots?
 * [Click Here](https://github.com/Eselyx/MysteryBoxes/wiki/Mystery-Loots) to learn about Mystery Loots
 
 # Manage Mystery Boxes
