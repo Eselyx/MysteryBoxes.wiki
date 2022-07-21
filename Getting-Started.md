@@ -1,3 +1,7 @@
+# New Wiki
+Check it out by clicking [HERE](https://bit.ly/3IZ7Sgs)
+
+
 # Installation
 1. Purchase (thanks!) and download the plugin
 2. Unzip (if necessary) the package and put the ".jar" file in your server's /plugins/ directory
