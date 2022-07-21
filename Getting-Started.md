@@ -1,5 +1,6 @@
-# New Wiki
-Check it out by clicking [HERE](https://bit.ly/3IZ7Sgs)
+# Looking for Wiki?
+* This WIki is no longer mentained
+* Check out the new one by clicking [HERE](https://bit.ly/3IZ7Sgs)
 
 
 # Installation
